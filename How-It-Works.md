@@ -1,5 +1,3 @@
-#How It Works
-
 ## 1. Load and Process CSV
 
 1. Use drag-and-drop handlers to load a CSV file.
