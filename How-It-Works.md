@@ -3,6 +3,7 @@
 1. Use drag-and-drop handlers to load a CSV file.
 1. Parse it using PapaParse.
 1. Save the first row as 'headers', which will be used as keys later.
+   * Headers are processed to make sure no two are the same. If two match, a number is added to the second one.
 1. Process all other rows as SurveyResponses, which contain answers indexed by the headers.
 
 ## 2. Collate responses
